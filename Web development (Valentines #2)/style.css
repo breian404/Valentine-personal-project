@@ -1,0 +1,78 @@
+body {
+  background: #efb0f6;
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.main-gif {
+  width: 250px;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+}
+
+.buttons {
+  margin-top: 20px;
+}
+
+button {
+  padding: 10px 25px;
+  font-size: 18px;
+  margin: 10px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+#yesBtn {
+  background: #ff4d88;
+  color: white;
+}
+
+#yesBtn:disabled {
+  background: #ffb3cc;
+  cursor: not-allowed;
+}
+
+#noBtn {
+  background: #ccc;
+}
+
+.yesBtnNew {
+  background: #ff4d88;
+  color: white;
+  padding: 10px 25px;
+  margin: 10px;
+  border-radius: 10px;
+  position: relative;
+  cursor: pointer;
+  animation: jump 1s infinite alternate;
+}
+
+@keyframes jump {
+  0% { top: 0px; left: 0px; }
+  25% { top: -10px; left: 10px; }
+  50% { top: 0px; left: 20px; }
+  75% { top: -10px; left: 10px; }
+  100% { top: 0px; left: 0px; }
+}
+
+.hidden {
+  display: none;
+}
+
+.pics img {
+  width: 150px;
+  margin: 10px;
+  border-radius: 15px;
+}
